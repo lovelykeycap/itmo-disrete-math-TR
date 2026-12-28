@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="820" viewBox="0 0 1000 820" role="img"><title>Транзисторная схема NAND</title>
+<rect width="1000" height="820" fill="white"/>
+<path d="M120,65 L910,65" fill="none" stroke="black" stroke-width="3.5" stroke-linecap="square"/>
+<text x="20" y="76" font-family="Arial, Helvetica, sans-serif" font-size="44" font-style="italic">V<tspan font-size="27" baseline-shift="sub">cc</tspan></text>
+<path d="M120,725 L910,725" fill="none" stroke="black" stroke-width="3.5" stroke-linecap="square"/>
+<text x="18" y="685" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="normal" font-style="italic" text-anchor="start" dominant-baseline="central" fill="black">GND</text>
+<path d="M390,65 L390,130" fill="none" stroke="black" stroke-width="3.5" stroke-linecap="square"/>
+<path d="M390,130 l-18,12 l36,22 l-36,22 l36,22 l-36,22 l36,22 l-18,12" fill="none" stroke="black" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M745,65 L745,130" fill="none" stroke="black" stroke-width="3.5" stroke-linecap="square"/>
+<path d="M745,130 l-18,12 l36,22 l-36,22 l36,22 l-36,22 l36,22 l-18,12" fill="none" stroke="black" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="194" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="normal" font-style="italic" text-anchor="middle" dominant-baseline="central" fill="black">R1</text>
+<text x="655" y="194" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="normal" font-style="italic" text-anchor="middle" dominant-baseline="central" fill="black">R2</text>
+<path d="M390,264 L390,352" fill="none" stroke="black" stroke-width="3.5" stroke-linecap="square"/>
+<circle cx="390" cy="382" r="70" fill="none" stroke="black" stroke-width="3.5"/>
+<path d="M340,352 L440,352" fill="none" stroke="black" stroke-width="5" stroke-linecap="square"/>
+<path d="M120,500 H290 L376,352" fill="none" stroke="black" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120,570 H280 L402,352" fill="none" stroke="black" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M344,408 L346.9606688713828,388.9150729675478 L359.07663686811856,395.92958075513167 Z" fill="black" stroke="black" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M369,412 L371.5796592623473,392.8598495802623 L383.83304075849713,399.63145514392403 Z" fill="black" stroke="black" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M414,352 L454,424 H555 V512 H673" fill="none" stroke="black" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="245" y="330" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="normal" font-style="italic" text-anchor="middle" dominant-baseline="central" fill="black">VT1</text>
+<text x="35" y="500" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="normal" font-style="italic" text-anchor="start" dominant-baseline="central" fill="black">A</text>
+<text x="35" y="570" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="normal" font-style="italic" text-anchor="start" dominant-baseline="central" fill="black">B</text>
+<path d="M745,264 L745,455" fill="none" stroke="black" stroke-width="3.5" stroke-linecap="square"/>
+<path d="M745,330 L910,330" fill="none" stroke="black" stroke-width="3.5" stroke-linecap="square"/>
+<text x="932" y="330" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="normal" font-style="italic" text-anchor="start" dominant-baseline="central" fill="black">Q</text>
+<circle cx="705" cy="512" r="70" fill="none" stroke="black" stroke-width="3.5"/>
+<path d="M673,462 L673,562" fill="none" stroke="black" stroke-width="5" stroke-linecap="square"/>
+<path d="M673,495 L745,455" fill="none" stroke="black" stroke-width="3.5" stroke-linecap="square"/>
+<path d="M673,527 L745,570" fill="none" stroke="black" stroke-width="3.5" stroke-linecap="square"/>
+<path d="M739,567 L719.9636570491815,563.7415268822923 L727.1665976251669,551.7366259223166 Z" fill="black" stroke="black" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M745,570 L745,725" fill="none" stroke="black" stroke-width="3.5" stroke-linecap="square"/>
+<text x="638" y="407" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="normal" font-style="italic" text-anchor="middle" dominant-baseline="central" fill="black">VT2</text>
+<path d="M790,725 L790,765" fill="none" stroke="black" stroke-width="3.5" stroke-linecap="square"/>
+<path d="M755,765 L825,765" fill="none" stroke="black" stroke-width="3.5" stroke-linecap="square"/>
+<path d="M767,780 L813,780" fill="none" stroke="black" stroke-width="3.5" stroke-linecap="square"/>
+<path d="M780,795 L800,795" fill="none" stroke="black" stroke-width="3.5" stroke-linecap="square"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="737" viewBox="0 0 1000 737" role="img"><title>Элемент NAND и таблица истинности</title>
+<rect width="1000" height="737" fill="white"/>
+<path d="M15,15 H985 V722 H15 Z" fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M225,100 L365,100" fill="none" stroke="black" stroke-width="4" stroke-linecap="square"/>
+<path d="M225,240 L365,240" fill="none" stroke="black" stroke-width="4" stroke-linecap="square"/>
+<text x="190" y="100" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">A</text>
+<text x="190" y="240" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">B</text>
+<path d="M365,75 H520 A95,95 0 0 1 520,265 H365 Z" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="473" y="170" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="bold" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">NAND</text>
+<circle cx="635" cy="170" r="20" fill="white" stroke="black" stroke-width="4"/>
+<path d="M655,170 L785,170" fill="none" stroke="black" stroke-width="4" stroke-linecap="square"/>
+<text x="845" y="170" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">AB</text>
+<path d="M813,138 L877,138" fill="none" stroke="black" stroke-width="3" stroke-linecap="square"/>
+<path d="M405,395 L405,688" fill="none" stroke="black" stroke-width="2.5" stroke-linecap="square"/>
+<path d="M525,395 L525,688" fill="none" stroke="black" stroke-width="2.5" stroke-linecap="square"/>
+<path d="M310,455 L675,455" fill="none" stroke="black" stroke-width="2.5" stroke-linecap="square"/>
+<text x="350" y="420" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">A</text>
+<text x="465" y="420" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">B</text>
+<text x="600" y="420" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">Out</text>
+<text x="350" y="490" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">0</text>
+<text x="465" y="490" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">0</text>
+<text x="600" y="490" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">1</text>
+<text x="350" y="550" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">0</text>
+<text x="465" y="550" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">1</text>
+<text x="600" y="550" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">1</text>
+<text x="350" y="610" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">1</text>
+<text x="465" y="610" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">0</text>
+<text x="600" y="610" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">1</text>
+<text x="350" y="670" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">1</text>
+<text x="465" y="670" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">1</text>
+<text x="600" y="670" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">0</text>
+</svg>
