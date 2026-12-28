@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="695" viewBox="0 0 1000 695" role="img"><title>Булева функция F(a, b, c, d)</title>
+<rect width="1000" height="695" fill="white"/>
+<path d="M200,142 L200,225" fill="none" stroke="black" stroke-width="4" stroke-linecap="square"/>
+<circle cx="200" cy="100" r="42" fill="white" stroke="black" stroke-width="4"/>
+<text x="200" y="100" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">a</text>
+<path d="M400,142 L400,225" fill="none" stroke="black" stroke-width="4" stroke-linecap="square"/>
+<circle cx="400" cy="100" r="42" fill="white" stroke="black" stroke-width="4"/>
+<text x="400" y="100" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">b</text>
+<path d="M600,142 L600,225" fill="none" stroke="black" stroke-width="4" stroke-linecap="square"/>
+<circle cx="600" cy="100" r="42" fill="white" stroke="black" stroke-width="4"/>
+<text x="600" y="100" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">c</text>
+<path d="M800,142 L800,225" fill="none" stroke="black" stroke-width="4" stroke-linecap="square"/>
+<circle cx="800" cy="100" r="42" fill="white" stroke="black" stroke-width="4"/>
+<text x="800" y="100" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">d</text>
+<path d="M95,225 H905 V500 H95 Z" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="500" y="362" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="normal" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">F(a, b, c, d)</text>
+<path d="M445,500 H479 V575 H498 L462,650 L426,575 H445 Z" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="520" y="622" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="normal" font-style="normal" text-anchor="start" dominant-baseline="central" fill="black">Result (0 or 1)</text>
+</svg>

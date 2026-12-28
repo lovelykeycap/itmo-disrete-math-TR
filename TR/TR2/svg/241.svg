@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="374" viewBox="0 0 432 374" role="img"><title>Матрица 4 × 4</title>
+<rect width="432" height="374" fill="white"/>
+<path d="M12,12 L12,362" fill="none" stroke="black" stroke-width="3" stroke-linecap="square"/>
+<path d="M12,12.0 L420,12.0" fill="none" stroke="black" stroke-width="3" stroke-linecap="square"/>
+<path d="M114,12 L114,362" fill="none" stroke="black" stroke-width="3" stroke-linecap="square"/>
+<path d="M12,99.5 L420,99.5" fill="none" stroke="black" stroke-width="3" stroke-linecap="square"/>
+<path d="M216,12 L216,362" fill="none" stroke="black" stroke-width="3" stroke-linecap="square"/>
+<path d="M12,187.0 L420,187.0" fill="none" stroke="black" stroke-width="3" stroke-linecap="square"/>
+<path d="M318,12 L318,362" fill="none" stroke="black" stroke-width="3" stroke-linecap="square"/>
+<path d="M12,274.5 L420,274.5" fill="none" stroke="black" stroke-width="3" stroke-linecap="square"/>
+<path d="M420,12 L420,362" fill="none" stroke="black" stroke-width="3" stroke-linecap="square"/>
+<path d="M12,362.0 L420,362.0" fill="none" stroke="black" stroke-width="3" stroke-linecap="square"/>
+<text x="63" y="55.75" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">1</text>
+<text x="165" y="55.75" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">1</text>
+<text x="63" y="143.25" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">1</text>
+<text x="165" y="143.25" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">1</text>
+<text x="267" y="143.25" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">1</text>
+<text x="165" y="230.75" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">1</text>
+<text x="267" y="230.75" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">1</text>
+<text x="63" y="318.25" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">1</text>
+<text x="267" y="318.25" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" font-style="normal" text-anchor="middle" dominant-baseline="central" fill="black">1</text>
+</svg>
